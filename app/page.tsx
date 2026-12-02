@@ -80,7 +80,7 @@ export default function Home() {
         <FloralSprig className="sprig sprig-right" />
         <div className="invitation-panel wrap">
           <Lotus className="section-lotus" />
-          <h2 id="invitation-heading">সস্নেহ আমন্ত্রণ</h2>
+          <h2 id="invitation-heading">শুভ বিবাহের আমন্ত্রণ</h2>
           <p>{wedding.invitation}</p>
         </div>
       </section>
